@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "SiteCheck",
+    "slug": "sitecheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "sitecheck",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "io.github.mohsenbernaoui.sitecheck",
+      "versionCode": 1,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#B7450F"
+      },
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "SiteCheck takes photos of the defects you record.",
+          "microphonePermission": false
+        }
+      ],
+      "./plugins/local-cleartext"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

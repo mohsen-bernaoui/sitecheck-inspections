@@ -1,0 +1,23 @@
+/** Invented past defects and what was done about them, so suggestions have something to draw on. */
+export const history: [title: string, note: string, severity: 'low' | 'medium' | 'high', fix: string][] = [
+  ['Fire exit blocked', 'Pallets stacked against the rear fire door', 'high', 'Clear the exit and paint a keep-clear box on the floor'],
+  ['Extinguisher out of date', 'CO2 extinguisher by the server room missed its yearly service', 'medium', 'Book the service contractor and add it to the monthly check'],
+  ['Smoke detector not responding', 'Test button does nothing on the second floor landing', 'high', 'Replace the detector head and test the loop'],
+  ['Exposed wiring', 'Junction box cover missing, live conductors visible', 'high', 'Isolate the circuit and fit a new cover'],
+  ['Overloaded socket', 'Chain of extension leads under the reception desk', 'medium', 'Remove the extensions and install extra sockets'],
+  ['Emergency light failed', 'Corridor luminaire stays dark during the power-off test', 'medium', 'Replace the battery pack and retest for three hours'],
+  ['Roof leak', 'Water stain spreading across ceiling tiles after rain', 'medium', 'Reseal the flashing and replace the stained tiles'],
+  ['Dripping pipe joint', 'Puddle under the cold water manifold in the plant room', 'low', 'Remake the joint and leave a drip tray until checked'],
+  ['Blocked drain', 'Standing water in the loading bay gully', 'low', 'Jet the drain and fit a leaf guard'],
+  ['Crack in load-bearing wall', 'Diagonal crack widening above the door lintel', 'high', 'Have a structural engineer assess and monitor the width'],
+  ['Damaged guard rail', 'Mezzanine rail bent and loose at the base plate', 'high', 'Close the area and anchor a replacement post'],
+  ['Trip hazard on walkway', 'Cable run across the main aisle without a cover', 'medium', 'Reroute overhead or fit a cable ramp'],
+  ['Uneven floor tile', 'Raised tile edge near the lift entrance', 'low', 'Relay the tile and check the screed underneath'],
+  ['Missing handrail', 'Stair to the basement has no rail on the open side', 'high', 'Fit a handrail to the open side'],
+  ['Ventilation not running', 'Extract fan in the battery charging area is silent', 'high', 'Stop charging until the fan motor is replaced'],
+  ['Mould on wall', 'Black patches behind shelving in the store room', 'medium', 'Fix the damp source, clean and move shelving off the wall'],
+  ['Chemicals unlabelled', 'Decanted cleaning liquid in a drinks bottle', 'high', 'Dispose safely and use labelled containers only'],
+  ['First aid kit empty', 'No plasters or dressings left in the workshop kit', 'low', 'Restock and name someone to check it monthly'],
+  ['Protective gear not worn', 'Two workers grinding without eye protection', 'medium', 'Brief the team and put goggles at the grinder'],
+  ['Window will not close', 'Latch broken, ground floor office left unsecured', 'low', 'Replace the latch and check the other frames'],
+];
